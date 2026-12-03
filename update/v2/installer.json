@@ -1,10 +1,10 @@
 {
   "manifest": {
     "schema": 1,
-    "version": "3.8.67",
-    "file": "DoorayPlus-3.8.67-Setup.exe",
-    "size": 48309248,
-    "sha256": "d1482a3903e59c3fa355fb5146b3b942b5b6b1cb0490ca46af6bbe799e391be9",
+    "version": "3.8.68",
+    "file": "DoorayPlus-3.8.68-Setup.exe",
+    "size": 48311808,
+    "sha256": "1eeacb7964b0520156bfb49c81904d0ce5bea92e0ba78f936bc1062893337998",
     "required": false,
     "installLayout": "independent-user-v1",
     "hostFiles": {
@@ -13,5 +13,5 @@
       "update-public.pem": "f0bcfad3beb4de9493c4bad78d3725b5cf90e79f7da8efa36b34db1a3f53fdec"
     }
   },
-  "signature": "GU4ZNMBfZ0TA/1YSJO5yL7ZBvoQ+Tf8U22p5r2NBXJul0ZRI9qIJmLwSCgpN+81Qq95rQRQzlsrF1tSLBTPNDQ=="
+  "signature": "wJRW/gEd8GBRsUEUgQfYKjfYZxFCQgyIHGdqu97i0o2+RgoyPZCoKPgsRmX5LZ8oUHhNkaiqY2hWnhjsixYoAQ=="
 }
