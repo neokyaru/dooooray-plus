@@ -392,6 +392,10 @@
   ],
   "lockedPacks": [
     {
+      "id": "ai슬롭콘",
+      "manifest": "packs/ai슬롭콘/pack.json"
+    },
+    {
       "id": "내가쓸고양이콘",
       "manifest": "packs/내가쓸고양이콘/pack.json"
     }
