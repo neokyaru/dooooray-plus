@@ -10,10 +10,6 @@
       "manifest": "packs/[a]음식추천하는도로롱/pack.json"
     },
     {
-      "id": "sigsegv",
-      "manifest": "packs/sigsegv/pack.json"
-    },
-    {
       "id": "개인용 냥콘",
       "manifest": "packs/개인용 냥콘/pack.json"
     },
@@ -388,6 +384,10 @@
     {
       "id": "젠슨황 실황 라이브콘",
       "manifest": "packs/젠슨황 실황 라이브콘/pack.json"
+    },
+    {
+      "id": "괴렘콘 촉촉팩 -2-",
+      "manifest": "packs/괴렘콘 촉촉팩 -2-/pack.json"
     }
   ],
   "lockedPacks": [
@@ -398,6 +398,10 @@
     {
       "id": "내가쓸고양이콘",
       "manifest": "packs/내가쓸고양이콘/pack.json"
+    },
+    {
+      "id": "덤블도어콘",
+      "manifest": "packs/덤블도어콘/pack.json"
     }
   ]
 }
