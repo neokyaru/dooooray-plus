@@ -2,18 +2,18 @@
   "manifest": {
     "schema": 2,
     "bootProtocol": 1,
-    "version": "3.8.93",
-    "archive": "theme-3.8.93.zip",
-    "size": 15334760,
-    "sha256": "aa3c816e1b3f315c1cf7258580c7c68fa25f9c7be31654505561414c0707a6e3",
+    "version": "3.8.95",
+    "archive": "theme-3.8.95.zip",
+    "size": 15337861,
+    "sha256": "e7ca3f2473ce5a294341976f6fbd4eb8ecd04047d1bf148ddd5bdc7d0440f551",
     "files": {
       "app/background-update-notice.mjs": "fab04e8801dbbcf1672bc377962555a4a7b69c52da7d106c91a5f8f0574a32cc",
       "app/background-update-policy.mjs": "2f8ff7efd8f3a4cd82c74be13cdb3b0bf349db1d4603076d740d02d496967d61",
       "app/boot-policy.mjs": "b03e929658dfe31fb2f2d916eece0d9aa157c71d1247ccabed53fca768e6e4d7",
       "app/chat-pdf-preview.js": "214ed8112061d86aafb4a5be6032fbf0a6a438a01fb7887a0c46e68a54453205",
       "app/chat-scroll.js": "78c6186554d6820c24c58a61a566b66c2fbb87aed60a564b68fc05b8f92cea77",
-      "app/compatibility.mjs": "58117d70f4c2117cf5f13c0f321fb39b3fb12d640f0d718639ed5017ce8a2a19",
-      "app/custom-emoticons.js": "db3bcb3e6d897750cba59b2089be2b48ba3fdc1db68c7604b505b6325780747b",
+      "app/compatibility.mjs": "d26ab70007adc02534f9ed931d5aa4051a315feed515daf723723c88b0f151f1",
+      "app/custom-emoticons.js": "d6e489359f269dff070b8029201a231c3652932f361ea8cdd31a395691234d99",
       "app/download-helper.mjs": "348a3b4abcaf2384238e66cb37f034411d50eeb8960c8a316d81de075c568fb3",
       "app/download-paths.mjs": "e4cabbd0c02ae9a04ac86facf6da848b3cf225258ad422dc04b0b226603cd9aa",
       "app/download-settings.mjs": "65ccbf57bb5890adac351c4ecc29820c6def93905e7d70f462fdf39567979f7e",
@@ -27,11 +27,12 @@
       "app/inline-videos.js": "f439567d3fb20743b86fd7dde25f7657a3b60b92899b41933a2edd23c23cf341",
       "app/installer-update.mjs": "afe4a68931630e9c630f656df283502e1d50cd7661b1cd8d056024cb9038fbb0",
       "app/korean-dictionary.mjs": "712c636a1450cf5e0e2584dc807f02fb4f8b7e686ebf5696e9706d523ee89120",
-      "app/launcher.mjs": "9a549087d7bbeb729616be4c207f524aeea405ce5f86912f99de319e0d841a61",
+      "app/launcher.mjs": "2ab776d9b265eb782244db4e3aca94e9be474217e750aa54b9937b2d5d1ef92f",
       "app/local-proofreading.mjs": "0b87ac2867beaef5afec2773bfef3d3ff7229416dba11564a6b6e178f3babd10",
       "app/native-dom.js": "35ab0d0f99f53275672cba8bcd9dbc9e5155a79d4c08eb0a75d09b4c48f04b32",
       "app/native-presence.mjs": "02068ee94795e1bdd5e938625563b356dae875a30f3da8cf235954f759d277b6",
       "app/open-download-folder.ps1": "09d908aa3a5fc807275def91aee1dbbbdf98c371f50461d92077cc58500e4bff",
+      "app/profile-position.js": "69b6f61291906a21bcca92c4c7ca97b7fa048df0887283ce4eb4fabcf4676d19",
       "app/proofreading-dictionary/ko-aff.dat": "7b8930ce1357691591a3c38afc9cba787ec6dce0e30d0438bd156c4b4c94dbdf",
       "app/proofreading-dictionary/ko-dic.dat": "ea275b5fe256925a95f9192a173f7c3d3c2480fa748371c64b89d7e0cc531b1d",
       "app/proofreading-dictionary/licenses/dictionary-ko.dat": "3e81dd90f6d8877ccb2ed2b262ce72ee8a6ccf3a21179a8949abf0d85ac7fda0",
@@ -79,7 +80,7 @@
       "app/spacing-editor.js": "d32f6b2dd2c4bdf5bf335ef9e13d2275aea734c491ec2e8e7a094089154f953c",
       "app/spacing-model.mjs": "ec21d281cfd46e5abf7903129471e06123f9cb2c5d6a41c4dd700883365bc11a",
       "app/spacing-service.mjs": "f82ea04d4fa615280aaf1f9deaf093f606fa78952afa9d0981bbaf2c6eb5dcbf",
-      "app/theme.js": "f2ee47cab13956223b708b0dc56594b7c03921f99b5bbacc24500748d2b72879",
+      "app/theme.js": "79a78eaa4720b378fe360b1e9ac71fd9add802fc780e1c192a2bb6f63ee91e14",
       "app/update-handoff.mjs": "4450f3eab33447564f00a4f80436d577ebd8687806023aab4ca95a1c29a3faa5",
       "app/update-handoff.ps1": "90f1b9bdc67d2fa962c75172cc4f55e48731ae3a3eff9e3200c09acd8e1a8a6c",
       "app/update-notice.ps1": "8c43c30588ebbe08234f32771a539d771a9e0bf1b3286e50c1cf36557804072d",
@@ -88,5 +89,5 @@
       "app/window-focus.ps1": "aff910cd53d0f859164f2a492cca769d51a2d98beb90bb22b46a280abc2cccf9"
     }
   },
-  "signature": "3aBWzO4kSZGuIfF6l9KRGGjZy7+flkCISSzYNmPasIJhcUI9ri4SuTjul4sOz2HOmFzEmyatOHE1BMNzcuLTBQ=="
+  "signature": "ggNvwOnyxA01NHoX9BLYGFXcqs+uWHEXfLRdTJ4HDeoX+naW34ceRBNffAupgKeET5zOjrAyCex8KBR/QS9+DA=="
 }
